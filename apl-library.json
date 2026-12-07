@@ -1,0 +1,20 @@
+{
+  "name": "poetry_plugin_shell",
+  "package": "poetry-plugin-shell",
+  "version": "1.0.0",
+  "title": "مكتبة poetry_plugin_shell — مكتبة poetry_plugin_shell للغة APL للغة APL",
+  "description": "مكتبة poetry_plugin_shell للغة APL. كلمات عربية للغة APL تلف حزمة poetry_plugin_shell.",
+  "entry": "poetry_plugin_shell_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "poetry-plugin-shell"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "poetry_plugin_shell"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-poetry_plugin_shell"
+}
