@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة poetry_plugin_shell للغة APL
 
 مكتبة poetry_plugin_shell للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `poetry_plugin_shell`.
